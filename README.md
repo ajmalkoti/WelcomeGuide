@@ -4,26 +4,18 @@ Over the year many rules are amended and it is difficult to get the latest one. 
 
 This repository is meant to reduce the delay by apprising researcher about necessary rules/procedures. We also provide some "How to __ ?" examples to ease your work. This repository serves as a starting guide. 
 
-## Official Procedure
+## Rules related to
 
-* Joining institute
-  
-  * Permanent Staff
-  * Temporary Staff (Project Associate, Project Scientist, JRF/SRF)
+1. [Joining and code of condust](./joining/main.md)
 
-* Workhours: 
-  
-  - For permanent staff 09:00 - 17:30 Hrs, Monday-Friday 5 days a week.
-  
-  - For research scholar, etc the workhours are 09:00 - 17:30 Hrs, Monday-Saturday 6 days a week.
+2. [Purchase](./purchase/main.md)
 
-* [Leave](./leave/main.md)
+3. [Leave](./leave/main.md)
 
-* * The number of leaves for temporary staff is limited for 
+4. [Travel](./travel/main.md)
 
-* [Travel](./travel/main.md)
+5. [Hosting Events](./events/main.md)
 
-* [Purchase](./purchase/main.md)
 
 ## Facilities available
 
