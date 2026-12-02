@@ -16,6 +16,13 @@ This repository is meant to reduce the delay by apprising researcher about neces
 
 5. [Hosting Events](./events/main.md)
 
+6. [Attending conferences/training program](./conference_training_etc/main.md) 
+
+   
+
+## Resources for students/researchers
+
+A lot of resources for students/researchers are available through this [dedicated page](./study/main.md).
 
 ## Facilities available
 
